@@ -9,6 +9,11 @@ requirements = []
 path = 'contracts/crop-futures.clar'
 clarity_version = 2
 epoch = 2.5
+
+[contracts.weather-insurance]
+path = 'contracts/weather-insurance.clar'
+clarity_version = 2
+epoch = 2.5
 [repl.analysis]
 passes = ['check_checker']
 
